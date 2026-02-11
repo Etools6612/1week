@@ -400,6 +400,9 @@ info=(f"""{style} \033[1;32mAUTHOR   \033[1;37m: \033[1;32mOWNED BY VIPER COMPAN
 {style} \033[1;32mTYPE     \033[1;37m: \033[1;32mAUTO CREATE FACEBOOK
 {style} \033[1;32mSTATUS   \033[1;37m: \033[1;32mPAID
 {style} \033[1;32mSYSTEM   \033[1;37m: \033[1;32mDATA/WIFI
+{style} \033[1;32mRENT STATUS   \033[1;37m: \033[1;32m 1-WEEK
+{style} \033[1;32mactivation code   \033[1;37m: \033[1;32m1week-PZU6D0MG
+{style} \033[1;32mDATE   \033[1;37m: \033[1;32mFEB 11-18
 {style} \033[1;32mVERSION  \033[1;37m: \033[1;32m{versionn}""")
 #▬▭▬▭▬▭▬▭[INFO]▬▭▬▭▬▭▬▭#
 def main_logo():
@@ -511,4 +514,5 @@ def confirm_id(mail,uid,otp,data,ses,random_password):
 #else:asyncio.run(bypass())
 
 #asyncio.run(bypass())
+
 main()
